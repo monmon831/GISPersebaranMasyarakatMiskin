@@ -1,0 +1,872 @@
+{
+  "type" : "FeatureCollection",
+  "features" : [
+    {
+      "type" : "Feature",
+      "id" : 0,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.526027,
+          0.59262999999999999
+        ]
+      },
+      "properties" : {
+        "FID" : 0,
+        "Nama_Anggo" : "Nurcaya (Ketua Kelompok)",
+        "DD_X_" : 101.526027,
+        "DD_Y_" : 0.59262999999999999
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 1,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.530038,
+          0.59408300000000003
+        ]
+      },
+      "properties" : {
+        "FID" : 1,
+        "Nama_Anggo" : "Ratna Wilis",
+        "DD_X_" : 101.530038,
+        "DD_Y_" : 0.59408300000000003
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 2,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.49663049999999,
+          0.59247870000000002
+        ]
+      },
+      "properties" : {
+        "FID" : 2,
+        "Nama_Anggo" : "Relince",
+        "DD_X_" : 101.49663049999999,
+        "DD_Y_" : 0.59247870000000002
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 3,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.4966227,
+          0.59270160000000005
+        ]
+      },
+      "properties" : {
+        "FID" : 3,
+        "Nama_Anggo" : "Kana Eni",
+        "DD_X_" : 101.4966227,
+        "DD_Y_" : 0.59270160000000005
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 4,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.52022599999999,
+          0.60584400000000005
+        ]
+      },
+      "properties" : {
+        "FID" : 4,
+        "Nama_Anggo" : "Fika Jurahmi",
+        "DD_X_" : 101.52022599999999,
+        "DD_Y_" : 0.60584400000000005
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 5,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.51957,
+          0.60440300000000002
+        ]
+      },
+      "properties" : {
+        "FID" : 5,
+        "Nama_Anggo" : "Asrina",
+        "DD_X_" : 101.51957,
+        "DD_Y_" : 0.60440300000000002
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 6,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.520241,
+          0.60487400000000002
+        ]
+      },
+      "properties" : {
+        "FID" : 6,
+        "Nama_Anggo" : "Asmawarni",
+        "DD_X_" : 101.520241,
+        "DD_Y_" : 0.60487400000000002
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 7,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.52022599999999,
+          0.60584400000000005
+        ]
+      },
+      "properties" : {
+        "FID" : 7,
+        "Nama_Anggo" : "Kamsiah",
+        "DD_X_" : 101.52022599999999,
+        "DD_Y_" : 0.60584400000000005
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 8,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.500653,
+          0.59113000000000004
+        ]
+      },
+      "properties" : {
+        "FID" : 8,
+        "Nama_Anggo" : "Juminten",
+        "DD_X_" : 101.500653,
+        "DD_Y_" : 0.59113000000000004
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 9,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.5105427,
+          0.5916553
+        ]
+      },
+      "properties" : {
+        "FID" : 9,
+        "Nama_Anggo" : "Nur Afni",
+        "DD_X_" : 101.5105427,
+        "DD_Y_" : 0.5916553
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 10,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.489773,
+          0.58647400000000005
+        ]
+      },
+      "properties" : {
+        "FID" : 10,
+        "Nama_Anggo" : "Kurniawati",
+        "DD_X_" : 101.489773,
+        "DD_Y_" : 0.58647400000000005
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 11,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.500653,
+          0.59113000000000004
+        ]
+      },
+      "properties" : {
+        "FID" : 11,
+        "Nama_Anggo" : "Yusnaini",
+        "DD_X_" : 101.500653,
+        "DD_Y_" : 0.59113000000000004
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 12,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.513676,
+          0.60941400000000001
+        ]
+      },
+      "properties" : {
+        "FID" : 12,
+        "Nama_Anggo" : "Lasiyem",
+        "DD_X_" : 101.513676,
+        "DD_Y_" : 0.60941400000000001
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 13,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.52988999999999,
+          0.59254200000000001
+        ]
+      },
+      "properties" : {
+        "FID" : 13,
+        "Nama_Anggo" : "Paini (Ketua Kelompok)",
+        "DD_X_" : 101.52988999999999,
+        "DD_Y_" : 0.59254200000000001
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 14,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.52028,
+          0.60583500000000001
+        ]
+      },
+      "properties" : {
+        "FID" : 14,
+        "Nama_Anggo" : "Misrianti",
+        "DD_X_" : 101.52028,
+        "DD_Y_" : 0.60583500000000001
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 15,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.51957,
+          0.60440300000000002
+        ]
+      },
+      "properties" : {
+        "FID" : 15,
+        "Nama_Anggo" : "Sri Rahayu",
+        "DD_X_" : 101.51957,
+        "DD_Y_" : 0.60440300000000002
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 16,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.52022599999999,
+          0.60584400000000005
+        ]
+      },
+      "properties" : {
+        "FID" : 16,
+        "Nama_Anggo" : "Pilamardianti",
+        "DD_X_" : 101.52022599999999,
+        "DD_Y_" : 0.60584400000000005
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 17,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.51957,
+          0.60440300000000002
+        ]
+      },
+      "properties" : {
+        "FID" : 17,
+        "Nama_Anggo" : "Zarima",
+        "DD_X_" : 101.51957,
+        "DD_Y_" : 0.60440300000000002
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 18,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.52023199999999,
+          0.59162800000000004
+        ]
+      },
+      "properties" : {
+        "FID" : 18,
+        "Nama_Anggo" : "Ernawati",
+        "DD_X_" : 101.52023199999999,
+        "DD_Y_" : 0.59162800000000004
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 19,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.53093490000001,
+          0.59888779999999997
+        ]
+      },
+      "properties" : {
+        "FID" : 19,
+        "Nama_Anggo" : "Lastri Yulita",
+        "DD_X_" : 101.53093490000001,
+        "DD_Y_" : 0.59888779999999997
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 20,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.530038,
+          0.59408300000000003
+        ]
+      },
+      "properties" : {
+        "FID" : 20,
+        "Nama_Anggo" : "Delvi Susanti",
+        "DD_X_" : 101.530038,
+        "DD_Y_" : 0.59408300000000003
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 21,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.513312,
+          0.61009500000000005
+        ]
+      },
+      "properties" : {
+        "FID" : 21,
+        "Nama_Anggo" : "Marianti",
+        "DD_X_" : 101.513312,
+        "DD_Y_" : 0.61009500000000005
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 22,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.543556,
+          0.57060599999999995
+        ]
+      },
+      "properties" : {
+        "FID" : 22,
+        "Nama_Anggo" : "Wardini (Ketua Kelompok)",
+        "DD_X_" : 101.543556,
+        "DD_Y_" : 0.57060599999999995
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 23,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.53393800000001,
+          0.57610799999999995
+        ]
+      },
+      "properties" : {
+        "FID" : 23,
+        "Nama_Anggo" : "Eka putri",
+        "DD_X_" : 101.53393800000001,
+        "DD_Y_" : 0.57610799999999995
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 24,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.533923,
+          0.57601800000000003
+        ]
+      },
+      "properties" : {
+        "FID" : 24,
+        "Nama_Anggo" : "Jurianto",
+        "DD_X_" : 101.533923,
+        "DD_Y_" : 0.57601800000000003
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 25,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.5340023,
+          0.57699440000000002
+        ]
+      },
+      "properties" : {
+        "FID" : 25,
+        "Nama_Anggo" : "Lestari",
+        "DD_X_" : 101.5340023,
+        "DD_Y_" : 0.57699440000000002
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 26,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.534175,
+          0.57633900000000005
+        ]
+      },
+      "properties" : {
+        "FID" : 26,
+        "Nama_Anggo" : "Murni",
+        "DD_X_" : 101.534175,
+        "DD_Y_" : 0.57633900000000005
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 27,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.547718,
+          0.57697699999999996
+        ]
+      },
+      "properties" : {
+        "FID" : 27,
+        "Nama_Anggo" : "Ica",
+        "DD_X_" : 101.547718,
+        "DD_Y_" : 0.57697699999999996
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 28,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.537178,
+          0.57254700000000003
+        ]
+      },
+      "properties" : {
+        "FID" : 28,
+        "Nama_Anggo" : "Rosnilawati",
+        "DD_X_" : 101.537178,
+        "DD_Y_" : 0.57254700000000003
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 29,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.5402824,
+          0.57126849999999996
+        ]
+      },
+      "properties" : {
+        "FID" : 29,
+        "Nama_Anggo" : "Sumiati Riana Sari",
+        "DD_X_" : 101.5402824,
+        "DD_Y_" : 0.57126849999999996
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 30,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.547718,
+          0.57697699999999996
+        ]
+      },
+      "properties" : {
+        "FID" : 30,
+        "Nama_Anggo" : "Siti aisyah",
+        "DD_X_" : 101.547718,
+        "DD_Y_" : 0.57697699999999996
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 31,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.547363,
+          0.57262999999999997
+        ]
+      },
+      "properties" : {
+        "FID" : 31,
+        "Nama_Anggo" : "Weni",
+        "DD_X_" : 101.547363,
+        "DD_Y_" : 0.57262999999999997
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 32,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.54574,
+          0.57081300000000001
+        ]
+      },
+      "properties" : {
+        "FID" : 32,
+        "Nama_Anggo" : "Yuna Maharani",
+        "DD_X_" : 101.54574,
+        "DD_Y_" : 0.57081300000000001
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 33,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.54603299999999,
+          0.57102399999999998
+        ]
+      },
+      "properties" : {
+        "FID" : 33,
+        "Nama_Anggo" : "Karmi(Ketua Kelompok)",
+        "DD_X_" : 101.54603299999999,
+        "DD_Y_" : 0.57102399999999998
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 34,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.547363,
+          0.57233999999999996
+        ]
+      },
+      "properties" : {
+        "FID" : 34,
+        "Nama_Anggo" : "Ratnawati",
+        "DD_X_" : 101.547363,
+        "DD_Y_" : 0.57233999999999996
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 35,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.545565,
+          0.57135599999999998
+        ]
+      },
+      "properties" : {
+        "FID" : 35,
+        "Nama_Anggo" : "Zubaidah",
+        "DD_X_" : 101.545565,
+        "DD_Y_" : 0.57135599999999998
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 36,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.54222300000001,
+          0.57091000000000003
+        ]
+      },
+      "properties" : {
+        "FID" : 36,
+        "Nama_Anggo" : "Suprapti",
+        "DD_X_" : 101.54222300000001,
+        "DD_Y_" : 0.57091000000000003
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 37,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.545587,
+          0.57640100000000005
+        ]
+      },
+      "properties" : {
+        "FID" : 37,
+        "Nama_Anggo" : "Sumiati",
+        "DD_X_" : 101.545587,
+        "DD_Y_" : 0.57640100000000005
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 38,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.54024,
+          0.57119500000000001
+        ]
+      },
+      "properties" : {
+        "FID" : 38,
+        "Nama_Anggo" : "Sumiati",
+        "DD_X_" : 101.54024,
+        "DD_Y_" : 0.57119500000000001
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 39,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.54387800000001,
+          0.570608
+        ]
+      },
+      "properties" : {
+        "FID" : 39,
+        "Nama_Anggo" : "Rita Ria Susanti",
+        "DD_X_" : 101.54387800000001,
+        "DD_Y_" : 0.570608
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 40,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.547836,
+          0.57448399999999999
+        ]
+      },
+      "properties" : {
+        "FID" : 40,
+        "Nama_Anggo" : "Elmayana",
+        "DD_X_" : 101.547836,
+        "DD_Y_" : 0.57448399999999999
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 41,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.53771399999999,
+          0.571245
+        ]
+      },
+      "properties" : {
+        "FID" : 41,
+        "Nama_Anggo" : "Normah",
+        "DD_X_" : 101.53771399999999,
+        "DD_Y_" : 0.571245
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 42,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.53662490000001,
+          0.57256200000000002
+        ]
+      },
+      "properties" : {
+        "FID" : 42,
+        "Nama_Anggo" : "Sarinah",
+        "DD_X_" : 101.53662490000001,
+        "DD_Y_" : 0.57256200000000002
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 43,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.53315600000001,
+          0.57831699999999997
+        ]
+      },
+      "properties" : {
+        "FID" : 43,
+        "Nama_Anggo" : "Misrawati",
+        "DD_X_" : 101.53315600000001,
+        "DD_Y_" : 0.57831699999999997
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 44,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.538234,
+          0.57108199999999998
+        ]
+      },
+      "properties" : {
+        "FID" : 44,
+        "Nama_Anggo" : "Dahlia",
+        "DD_X_" : 101.538234,
+        "DD_Y_" : 0.57108199999999998
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 45,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.544602,
+          0.57162800000000002
+        ]
+      },
+      "properties" : {
+        "FID" : 45,
+        "Nama_Anggo" : "Fitriana",
+        "DD_X_" : 101.544602,
+        "DD_Y_" : 0.57162800000000002
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 46,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.544319,
+          0.571488
+        ]
+      },
+      "properties" : {
+        "FID" : 46,
+        "Nama_Anggo" : "Ramzita",
+        "DD_X_" : 101.544319,
+        "DD_Y_" : 0.571488
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 47,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.545587,
+          0.57640100000000005
+        ]
+      },
+      "properties" : {
+        "FID" : 47,
+        "Nama_Anggo" : "Ibat Asni",
+        "DD_X_" : 101.545587,
+        "DD_Y_" : 0.57640100000000005
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 48,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.545587,
+          0.57640100000000005
+        ]
+      },
+      "properties" : {
+        "FID" : 48,
+        "Nama_Anggo" : "Putri Yeni",
+        "DD_X_" : 101.545587,
+        "DD_Y_" : 0.57640100000000005
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 49,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.538802,
+          0.57123999999999997
+        ]
+      },
+      "properties" : {
+        "FID" : 49,
+        "Nama_Anggo" : "Yusmawati",
+        "DD_X_" : 101.538802,
+        "DD_Y_" : 0.57123999999999997
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 50,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          101.534098,
+          0.57594199999999995
+        ]
+      },
+      "properties" : {
+        "FID" : 50,
+        "Nama_Anggo" : "Dewi rahayu",
+        "DD_X_" : 101.534098,
+        "DD_Y_" : 0.57594199999999995
+      }
+    }
+  ]
+}

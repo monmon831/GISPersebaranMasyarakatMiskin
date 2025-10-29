@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Informasi Geografis</title>
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            display: flex;
+            min-height: 100vh;
+            background-color: #f4f4f4;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 250px;
+            background: linear-gradient(to bottom, #6a82fb, #3b60e4);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .sidebar .profile {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .sidebar .profile img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            border: 3px solid #fff;
+            object-fit: cover;
+            margin-bottom: 10px;
+        }
+
+        .sidebar h3 {
+            font-size: 1.2rem;
+        }
+
+        .sidebar nav ul {
+            list-style: none;
+            width: 100%;
+        }
+
+        .sidebar nav li {
+            display: flex;
+            align-items: center;
+            padding: 15px 20px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .sidebar nav li img {
+            margin-right: 10px;
+            width: 20px;
+            height: 20px;
+        }
+
+        .sidebar nav li:hover,
+        .sidebar nav li.active {
+            background-color: #ff5e62;
+        }
+
+        /* Content Area */
+        .content {
+            flex: 1;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+            background-color: #6a82fb;
+            color: white;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        header h1 {
+            font-size: 1.5rem;
+        }
+
+        /* Form dan Map Container */
+        .form-map-container {
+            display: flex;
+            gap: 20px;
+            height: 100%;
+        }
+
+        /* Form Input */
+        .form-container {
+            flex: 1;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .form-container h2 {
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+        }
+
+        .form-container input,
+        .form-container button {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        .form-container input:focus {
+            border-color: #6a82fb;
+            outline: none;
+        }
+
+        .form-container button {
+            background-color: #6a82fb;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .form-container button:hover {
+            background-color: #5a72e0;
+        }
+
+        /* Map Section */
+        .map-container {
+            flex: 2;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        @media (max-width: 768px) {
+            .form-map-container {
+                flex-direction: column;
+            }
+        }
+        /* Menghilangkan warna biru dan garis bawah pada link */
+a {
+    color: white; /* Mengubah warna teks menjadi hitam */
+    text-decoration: none; /* Menghilangkan garis bawah */
+}
+
+a:hover {
+    color: #ff5733; /* Mengubah warna teks saat hover (opsional) */
+    text-decoration: underline; /* Garis bawah saat hover (opsional) */
+}
+
+/* Memberikan gaya untuk elemen menu */
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 10px 0;
+    display: flex;
+    align-items: center;
+}
+
+nav ul li img {
+    margin-right: 8px;
+}
+
+    </style>
+</head>
+<body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="profile">
+            <img src="assets/icon.png" alt="Admin Icon">
+            <h3>Admin</h3>
+            <p>Administrator</p>
+        </div>
+        <nav>
+            <nav>
+                <ul>
+                    <li>
+                        <img src="assets/icon.png" alt="Admin Menu">
+                        <a href="Admin.html">ADMIN</a> <!-- Memastikan link dapat diklik -->
+                    </li>
+                    <li>
+                        <img src="assets/map_icon.png" alt="Persebaran">
+                        <a href="persebaran.html">PERSEBARAN</a> <!-- Menambahkan link untuk navigasi -->
+                    </li>
+                    <li class="active">
+                        <img src="assets/map_icon.png" alt="Tambah Persebaran">
+                        <a href="tambahpersebaran.html">TAMBAH PERSEBARAN</a> <!-- Menambahkan link untuk navigasi -->
+                    </li>
+                </ul>
+            </nav>            
+    </div>
+
+    <!-- Content -->
+    <div class="content">
+        <header>
+            <h1>Sistem Informasi Geografis Masyarakat Miskin Di Tebing Tinggi Okura</h1>
+        </header>
+
+        <!-- Form & Map Container -->
+        <div class="form-map-container">
+            <!-- Form Section -->
+            <div class="form-container">
+                <h2>PILIH LOKASI</h2>
+                <input type="text" placeholder="Nama Kepala Keluarga">
+                <input type="number" placeholder="Jumlah Anggota Keluarga">
+                <input type="text" placeholder="Kelompok PKH">
+                <input type="text" placeholder="Alamat">
+                <input type="text" placeholder="Koordinat X">
+                <input type="text" placeholder="Koordinat Y">
+                <p>Foto Rumah: <input type="file"></p>
+                <button>SIMPAN</button>
+            </div>
+
+            <!-- Map Section -->
+            <div class="map-container">
+                <!-- Placeholder Map menggunakan iframe dari Google Maps -->
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d255333.8622179278!2d101.35858640063708!3d0.6108169732083424!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31d4529e3801b2cf%3A0x15d8b2e45552ee6f!2sTebing%20Tinggi%20Okura%2C%20Kec.%20Rumbai%20Pesisir%2C%20Kota%20Pekanbaru%2C%20Riau!5e0!3m2!1sid!2sid!4v1734508033675!5m2!1sid!2sid"
+                    width="600" 
+                    height="450" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>            
+            </div>
+        </div>
+    </div>
+    <script>
+        // Menambahkan event listener untuk setiap menu item
+        document.querySelectorAll('nav ul li').forEach(item => {
+            item.addEventListener('click', function() {
+                // Mengambil href dari element <a> di dalam li
+                const link = this.querySelector('a').getAttribute('href');
+                window.location.href = link; // Navigasi ke halaman yang dituju
+            });
+        });
+    </script>
+
+    <script>
+        // Fungsi untuk handle submit form
+        document.querySelector('.form-container button').addEventListener('click', function(e) {
+            e.preventDefault();
+            
+            // Mengambil semua nilai input
+            const namaKK = document.querySelector('input[placeholder="Nama Kepala Keluarga"]').value;
+            const jumlahAnggota = document.querySelector('input[placeholder="Jumlah Anggota Keluarga"]').value;
+            const kelompokPKH = document.querySelector('input[placeholder="Kelompok PKH"]').value;
+            const alamat = document.querySelector('input[placeholder="Alamat"]').value;
+            const koordinatX = document.querySelector('input[placeholder="Koordinat X"]').value;
+            const koordinatY = document.querySelector('input[placeholder="Koordinat Y"]').value;
+            const fotoRumah = document.querySelector('input[type="file"]').value;
+            
+            // Validasi
+            if(!namaKK || !jumlahAnggota || !kelompokPKH || !alamat || !koordinatX || !koordinatY) {
+                alert('Semua field harus diisi!');
+                return;
+            }
+            
+            // Jika semua valid, simpan data
+            alert('Data berhasil disimpan!');
+            // Reset form
+            document.querySelector('.form-container').reset();
+        });
+    </script>
+</body>
+</html>
